@@ -1,5 +1,5 @@
 body {
-    background-color: black;
+    background: linear-gradient(to right, black, indigo, black);
 }
 
 .btn {
@@ -42,7 +42,7 @@ body {
 }
 
 .pressed {
-    box-shadow: 4px 4px 4px 4px white;
+    box-shadow: 4px 4px 4px 4px aqua;
     opacity: 0.5;
 }
 
@@ -59,4 +59,5 @@ button {
     color: white;
     border: 1px solid purple;
     border-radius: 10px;
+    box-shadow: 2px 2px;
 }
